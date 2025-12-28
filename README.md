@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="http://go.dev/" target="blank"><img src="image.png" width="500" alt="Go Logo" /></a>
+  <a href="http://go.dev/" target="blank"><img src="go.png" width="500" alt="Go Logo" /></a>
 </p>
 
 # Go Gin vs Fiber - IAM Performance Comparison
